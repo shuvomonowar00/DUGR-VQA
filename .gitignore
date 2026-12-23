@@ -1,0 +1,89 @@
+# OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE and Editor settings
+.vscode/
+.idea/
+.qodo/
+.ipynb_checkpoints/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python runtime and environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# Ignore scratch directory (temporary scripts)
+scratch/
+
+# Ignore local temporary cache directories
+temp/
+
+# Ignore heavy dataset/cache file formats globally
+*.zip
+*.tar
+*.gz
+*.tgz
+*.rar
+*.7z
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.joblib
+*.pkl
+*.csv
+*.jsonl
+*.json
+
+# Ignore raw image dataset frames globally
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Ignore generated/cache directories specifically
+**/dataset_cache/
+**/visual_cache/
+**/hf_cache/
+**/features/
+**/predictions/
+**/done/
+**/reports/
+**/explanation_ready/
+**/dataset_btumqa_225k/
+
+# Ignore Hugging Face staging directory
+huggingface/
+
+# Frozen historical archive & local tracker (NEVER commit)
+old/
+task.md
+
+# Track only .gitignore and new/notebooks/ (plus plots/JSON inside notebooks/)
+new/*
+!new/notebooks/
+!new/notebooks/**
+!new/notebooks/**/*.png
+!new/notebooks/**/*.pdf
+!new/notebooks/**/*.json
+new/notebooks/**/__pycache__/
+new/notebooks/**/.ipynb_checkpoints/
+new/notebooks/**/*.pyc
+new/notebooks/**/*.csv
+new/notebooks/**/*.pt
+new/notebooks/**/*.pth
+new/notebooks/**/*.ckpt
+new/notebooks/**/*.zip

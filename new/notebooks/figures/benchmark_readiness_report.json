@@ -1,0 +1,27 @@
+{
+  "benchmark_name": "BTUMQA-120K",
+  "status": "APPROVED_FOR_PUBLICATION_TRAINING",
+  "total_qa_pairs": 120000,
+  "partitions": {
+    "train": 84000,
+    "val": 18000,
+    "test": 18000
+  },
+  "patient_disjointness": {
+    "train_pts": 876,
+    "val_pts": 188,
+    "test_pts": 187,
+    "cross_split_overlap": 0
+  },
+  "schema_columns": 48,
+  "unique_question_strings": 10003,
+  "banned_jargon_violations": 0,
+  "closed_set_classes": 23,
+  "generated_figures": [
+    "fig1_patient_disjoint_partitions.png",
+    "fig2_lexical_diversity_and_length.png",
+    "fig3_class_ontology_distribution.png",
+    "fig4_regional_uncertainty_and_weights.png",
+    "fig5_family_majority_predictability.png"
+  ]
+}
